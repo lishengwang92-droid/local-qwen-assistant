@@ -42,7 +42,7 @@ python3 --version
 git clone https://github.com/lishengwang92-droid/local-qwen-assistant.git
 cd local-qwen-assistant
 python3 -m pip install -r requirements.txt
-python3 -m streamlit run web_app.py
+python3 -m streamlit run web_app.py --server.address 127.0.0.1
 ```
 
 浏览器会自动打开本地网页。上传 PDF 后，可以询问研究目的、研究方法、主要结果、结论和局限性。
@@ -53,7 +53,7 @@ python3 -m streamlit run web_app.py
 cd ~/local-qwen-assistant
 git pull
 python3 -m pip install -r requirements.txt
-python3 -m streamlit run web_app.py
+python3 -m streamlit run web_app.py --server.address 127.0.0.1
 ```
 
 ## 终端版
