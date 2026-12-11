@@ -30,6 +30,6 @@ OMP_NUM_THREADS=1 python -m unittest discover -s tests -v
 
 [资料与许可](notes/SOURCES.md) · [科研与数据项目验收清单](notes/VALIDATION_CHECKLIST.md)
 
-## 秋招学习路线
+## 原创中文教材
 
-[秋招算法学习路线](notes/AUTUMN_RECRUITMENT.md) 把上游的机器学习、统计、时间序列和面试模块接到我们的三项实验。上游按需下载，不影响本项目的安装和测试。
+从[六课路线](course/COURSE.md)开始：数据与统计、回归、分类阈值、跨站点验证、负荷与光伏、项目复盘。每课有自己编写的虚构案例和练习，与上面的实验配套。外部课程只在资料地图注明来源，不是本仓库的内容或运行依赖。
