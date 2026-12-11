@@ -1,4 +1,12 @@
-# Local Qwen Assistant
+# Local ML Workbench
+
+一个在本地使用的机器学习与文档阅读工作台，面向环境、水务与能碳学习。
+
+- **机器学习实验**：进入 [ml-labs](ml-labs/README.md)，运行分类、跨站回归和逐时负荷／光伏三个原创合成实验。实验与聊天助手分别安装，不需要 Ollama 才能运行案例。
+- **本地文档助手**：保留原有的 Ollama 命令行聊天和网页 PDF 问答。运行方法见下方。
+- **数据与许可**：仓库不含私有论文、用户文件、训练数据集或模型权重。学习资料只提供链接和出处；原始代码采用 [MIT](LICENSE)。
+
+## Local Qwen Assistant：运行指南
 
 在 macOS 上通过 Ollama 和 Python 运行本地 Qwen3.5 助手。
 

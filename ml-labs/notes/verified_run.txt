@@ -1,0 +1,21 @@
+1. Classification (synthetic)
+{
+  "test_n": 240,
+  "positive_rate": 0.1375,
+  "selected_threshold": 0.3,
+  "prior_average_precision": 0.1375,
+  "model_average_precision": 0.500011745990488,
+  "test_f1": 0.46153846153846156,
+  "test_precision": 0.46875,
+  "test_recall": 0.45454545454545453
+}
+2. Cross-station regression (synthetic)
+         design         model  pooled_mae  station_equal_mae
+     row_random random_forest    0.609042           0.635445
+     row_random  train_median    1.713245           1.740850
+station_holdout random_forest    1.700561           1.817122
+station_holdout  train_median    1.775002           1.797904
+3. Monthly load and PV billing (synthetic)
+               model  hourly_mae  monthly_balance_error_kwh  pv_self_use_rate_absolute_error_pp  simulated_bill_savings_absolute_error
+temperature_template    1.880943               3.637979e-12                            0.002797                               4.001590
+       boosted_trees    1.462489               3.637979e-12                            0.069337                              43.927599
