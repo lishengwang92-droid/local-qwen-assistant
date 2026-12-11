@@ -29,3 +29,7 @@ OMP_NUM_THREADS=1 python -m unittest discover -s tests -v
 - **真实项目接入**：在新分支由原始发布源取数，记录 DOI、许可、时区、单位、范围及排除规则。此仓库不含未发表论文、原始数据、私钥、个人信息或已有项目代码。
 
 [资料与许可](notes/SOURCES.md) · [科研与数据项目验收清单](notes/VALIDATION_CHECKLIST.md)
+
+## 秋招学习路线
+
+[秋招算法学习路线](notes/AUTUMN_RECRUITMENT.md) 把上游的机器学习、统计、时间序列和面试模块接到我们的三项实验。上游按需下载，不影响本项目的安装和测试。
