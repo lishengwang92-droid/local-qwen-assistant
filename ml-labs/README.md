@@ -2,15 +2,22 @@
 面向环境、水务和能碳的数据分析练习。这里把公开课程整理成学习路线，再用原创、可复跑的合成数据案例验证每个方法。不抄课程 Notebook，不把演示分数当作论文或真实账单结果。
 
 ## 跑起来
-在仓库根目录执行（已用 Python 3.12 验证）：
+**先试一个不需要安装依赖的实验**（在 Git 仓库根目录执行）：
+
 ```bash
+python3 ml-labs/foundations_labs.py all
+```
+
+要运行完整 ML 实验和测试，从 Git 仓库根目录进入 `ml-labs`（已用 Python 3.12 验证）：
+```bash
+cd ml-labs
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
 OMP_NUM_THREADS=1 python -m ml_workbench
 OMP_NUM_THREADS=1 python -m unittest discover -s tests -v
 ```
-想交互运行：`python -m pip install -r requirements-notebooks.txt` 后从仓库根目录启动 `python -m jupyterlab`。Notebook 和命令行共用同一份实验代码。
+想交互运行：`python -m pip install -r requirements-notebooks.txt` 后仍在 `ml-labs` 目录启动 `python -m jupyterlab`。Notebook 和命令行共用同一份实验代码。
 
 ## 三个原创案例
 
@@ -26,7 +33,7 @@ OMP_NUM_THREADS=1 python -m unittest discover -s tests -v
 - **第 1 步**：先跑 01，解释为什么 AP 的朴素基线等于测试集阳性比例。只在验证集改阈值并说明实际漏报、误报代价。
 - **第 2 步**：跑 02，把 split 和评分单位写在模型表前。练习：加入区域字段后按整区域留出，不得让同站进入训练与测试。
 - **第 3 步**：跑 03，先检查逐月能量守恒和光伏自用的物理上限，再报告自用率及账单节省误差。只用月账单做回顾性重建，不能宣传为事前预测。
-- **真实项目接入**：在新分支由原始发布源取数，记录 DOI、许可、时区、单位、范围及排除规则。此仓库不含未发表论文、原始数据、私钥、个人信息或已有项目代码。
+- **真实项目接入**：在独立的非公开工作目录处理，不放到这个公开仓库的任何分支。另行记录数据来源、许可、时区、单位和排除规则；公开课程只保留合成数据和公开材料的引用。
 
 [资料与许可](notes/SOURCES.md) · [科研与数据项目验收清单](notes/VALIDATION_CHECKLIST.md)
 
