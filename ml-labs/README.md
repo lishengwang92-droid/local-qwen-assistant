@@ -33,3 +33,5 @@ OMP_NUM_THREADS=1 python -m unittest discover -s tests -v
 ## 原创中文教材
 
 从[六课路线](course/COURSE.md)开始：数据与统计、回归、分类阈值、跨站点验证、负荷与光伏、项目复盘。每课有自己编写的虚构案例和练习，与上面的实验配套。新增 SQL、空间验证、概率校准、时序、能碳数据、文档检索等十二节进阶课，以及[六个可运行实验](ADVANCED_LABS.md)。外部课程仅列于资料地图，不是本仓库的内容或运行依赖。
+
+[八节专题](course/COURSE.md#专题从模型原理到可靠发布)包括优化、神经网络、卷积、注意力、推荐、异常检测、推理时延和发布检查；配套[五个纯 Python 实验](FOUNDATIONS_LABS.md)。
